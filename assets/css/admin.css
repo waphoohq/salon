@@ -1,0 +1,11 @@
+.admin-table-wrap {
+    overflow-x: auto;
+}
+
+.admin-search {
+    max-width: 320px;
+}
+
+.card-stat {
+    border-left: 4px solid #fab4ca;
+}
